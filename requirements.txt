@@ -1,4 +1,4 @@
-transformers==5.3.0
+transformers==5.5.0
 pytorch-lightning==2.6.1
 wandb~=0.10.15
 nltk~=3.5
